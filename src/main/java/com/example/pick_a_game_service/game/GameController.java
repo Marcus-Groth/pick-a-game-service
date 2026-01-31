@@ -14,8 +14,10 @@ public class GameController {
         this.gameService = gameService;
     }
 
+    // CrossOrigin
     // ResponseEntity represents the whole HTTP response: status code, headers, and body
     // body: GameDto, status code: 200
+    @CrossOrigin(origins = "http://localhost:3000/")
     @GetMapping("/api/v1/games/{platform}")
     @ResponseBody
     public ResponseEntity<GameDto> getRandomGame(@PathVariable("platform") String platform) {
