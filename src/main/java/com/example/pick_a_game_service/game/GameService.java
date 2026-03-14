@@ -25,7 +25,8 @@ public class GameService {
         return new GameDto(
                 gameEntity.getId(),
                 gameEntity.getName(),
-                gameEntity.getPlatform()
+                gameEntity.getPlatform(),
+                gameEntity.getDescription()
         );
     }
 }
